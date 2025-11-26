@@ -1,6 +1,19 @@
-# Cheese
+Welcome to the Cheesus Wiki!\
+Here you will find every feature added by the mod.
+<br><br><br><br><br>
+## Getting Started – Cheese Production
+With this cheese you can create every other type of cheese included with this mod.
 
-## The different kind of cheese
+Process: place three milk buckets in the cheese strainer.\
+Particles should appear, to indicate it's working correctly. \
+After some time, one cheese wheel can be harvested.
+
+All you need:\
+• 3 buckets of milk\
+• cheese strainer
+
+
+## Cheese Types
 
 There are 6 different kinds of cheese and there is the default cheese and 5 that need to be placed under specific conditions for it to become the special one.\
 *Image of all cheese variants*\
