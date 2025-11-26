@@ -15,11 +15,12 @@ All you need:\
 
 ## Cheese Types
 
-There are 6 different kinds of cheese and there is the default cheese and 5 that need to be placed under specific conditions for it to become the special one.\
-*Image of all cheese variants*\
-These special ones will also give the player different effects. Out of all these cheese variants you can make more different kind of food.
+There are 6 different kinds of cheese.\
+From the basic cheese other types with special properties can be made.
 
-### Default Cheese
+*Image of all cheese variants*\
+
+Default Cheese
 
 *image of Cheese strainer next to default cheese*\
 The cheese base for all other variants can be made with the cheese strainer, some milk and time.\
