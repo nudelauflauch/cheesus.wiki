@@ -27,7 +27,7 @@ The diabolical cheese will transform when placed in the nether and will give the
 Image of cheese in cheese strainer and grey cheese next to it
 This cheese has to placed into the cheese strainer again for the maximum age time and will give the player strength for 10 seconds.
 
-#### White Mold Cheese
+### White Mold Cheese
 Image of cheese in dark cave
 The normal cheese needs to be placed in a dark spot where the light level needs to be below 5 for it to develop the rare white mold.
 It will grant reganeration for 10 seconds when the cheese or the cheese slice is eaten.
