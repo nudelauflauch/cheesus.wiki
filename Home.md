@@ -18,3 +18,19 @@ After some time, one cheese wheel can be harvested.
 <img width="252" height="293" alt="strainer" src="https://github.com/user-attachments/assets/e39fd1ff-0396-405c-8356-38fcf8e5a213" /> 
 
 <br><br>
+
+## The Blocks
+
+### Cheese Strainer
+<img width="125" height="145" alt="s1" src="https://github.com/user-attachments/assets/ba88bc52-011d-4620-ac3f-263f92b0e45a" />
+<img width="125" height="145" alt="s3" src="https://github.com/user-attachments/assets/04a5487e-e235-4150-894c-9b7ee3fb47e6" />
+<img width="125" height="145" alt="s2" src="https://github.com/user-attachments/assets/beb9d6f4-2412-47cd-91ed-35869921e5b5" />
+
+Primerily, this block is used for cheese production. \
+But can also be filled with water (more on that [here](https://github.com/nudelauflauch/cheesus/wiki/Redstone-Integration#cheese-strainer-as-a-timer)).
+
+### Cheese Cover
+<img width="716" height="448" alt="Bildschirmfoto 2025-11-27 um 12 18 26" src="https://github.com/user-attachments/assets/5cdbad02-5614-4102-a693-14692f01259f" /> \
+This decorational block works just like a picture frame, \
+except it can only placed on the ground, and things will be\
+ displaced in their block form, if they have one.
