@@ -1,1 +1,4 @@
-[Home](https://github.com/nudelauflauch/cheesus/wiki)&nbsp;&nbsp;&nbsp;&nbsp;[Cheese Types](https://github.com/nudelauflauch/cheesus/wiki/Cheese-Types)&nbsp;&nbsp;&nbsp;&nbsp;[Food](https://github.com/nudelauflauch/cheesus/wiki/Food)&nbsp;&nbsp;&nbsp;&nbsp;[Redstone Integration](https://github.com/nudelauflauch/cheesus/wiki/Redstone-Integration)
+[Home](/home.md)\
+[Cheese Types](/cheese-Types.md)\
+[Food](/food.md)\
+[Redstone Integration](/redstone-Integration.md)\
