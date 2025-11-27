@@ -14,6 +14,5 @@ the cheese and the strainer himself will be dropped.
 ### Cheese Strainer As A Timer
 <img width="240" height="252" alt="redstone3" src="https://github.com/user-attachments/assets/03cbd363-74b0-48da-9857-674cdcdc9800" />\
 Water can be filled into the cheese strainer\
-and will slowly run out over time.
-The redstone level\
-will lower over time (15,12,9,6,3,0).
+and will slowly run out over time.\
+The redstone level\will lower over time (15,12,9,6,3,0).
