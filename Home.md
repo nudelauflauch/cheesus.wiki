@@ -33,4 +33,5 @@ Primerily, this block is used for cheese production. But can also be filled with
 ### Cheese Cover
 
 <img width="600" height="373" alt="Bildschirmfoto 2025-11-27 um 12 18 26" src="https://github.com/user-attachments/assets/5cdbad02-5614-4102-a693-14692f01259f" />\
-This decorational block works just like a picture frame, except it can also display block models. But it should be used for cheese :).
+Its aim is to display cheese but it can be used for much more. \
+This decorational block works just like a picture frame, except it also displays block models.
