@@ -28,8 +28,7 @@ From the basic cheese other types with special properties can be made.
 
 <img width="194" height="128" alt="cheese" src="https://github.com/user-attachments/assets/c3405081-bf22-4de8-8aa9-4111c228dc29" />
       
-### Default Cheese
-*image of Cheese strainer next to default cheese*  
+### Default Cheese 
 Production: 3 buckets of milk into the cheese strainer.  
 This one is base for all other variants. It can be made with a cheese strainer, some milk, and patience.  
 It will not give any effect but it is really filling to the player and can be crafted into slices of placed and destroyed to also get the slices.
@@ -40,7 +39,6 @@ It will not give any effect but it is really filling to the player and can be cr
 
 ### Altitude Cheese
 
-*Image of altitude cheese on a mountain top*\
 Production: place regular cheese on a high mountain (above Y-level of 150).\
 After some time it will be transformed into altitude cheese. \
 When consumed, the player will get the resistence effect for 10 seconds.
