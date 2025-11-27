@@ -9,6 +9,7 @@ Four cheese slices can be combined into a cheese wheel.
 <img width="160" height="160" alt="sliced_blue_mold_cheese" src="https://github.com/user-attachments/assets/638927e5-6040-497d-b233-fa898c4fe80c" />
 <img width="160" height="160" alt="sliced_altitude_cheese" src="https://github.com/user-attachments/assets/672b7f70-012f-4914-833a-f53e647f5d49" />
 <img width="160" height="160" alt="sliced_cheese" src="https://github.com/user-attachments/assets/f411d598-120d-4cab-87e0-d9552d0c91e5" />
+<br>
 <img width="160" height="160" alt="sliced_diabolical_cheese" src="https://github.com/user-attachments/assets/1a005a9f-26d1-4134-91e7-48ca0eae0db5" />
 <img width="160" height="160" alt="sliced_grey_cheese" src="https://github.com/user-attachments/assets/4603a535-af8f-46a3-96dc-93cfab3553fb" />
 <img width="160" height="160" alt="sliced_white_mold_cheese" src="https://github.com/user-attachments/assets/3fbc2ec9-24b0-4141-96ba-0d6976e2beea" />
