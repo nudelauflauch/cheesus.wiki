@@ -1,1 +1,1 @@
-[Cheese Types](https://github.com/nudelauflauch/cheesus/wiki/Cheese-Types)
+[Home](https://github.com/nudelauflauch/cheesus/wiki)&nbsp;&nbsp;&nbsp;&nbsp;[Cheese Types](https://github.com/nudelauflauch/cheesus/wiki/Cheese-Types)&nbsp;&nbsp;&nbsp;&nbsp;[Food](https://github.com/nudelauflauch/cheesus/wiki/Food)
