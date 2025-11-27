@@ -18,6 +18,7 @@ Place three milk buckets into the cheese strainer. Particles should appear, to i
 <img width="252" height="293" alt="strainer" src="https://github.com/user-attachments/assets/e39fd1ff-0396-405c-8356-38fcf8e5a213" />
 
 The recipies for the other cheese varients are listed [here](/nudelauflauch/cheesus/wiki/Cheese-Types).
+The different kind of food items you can craft with this mod are [here](/nudelauflauch/cheesus/wiki/Food)
 
 ## The Blocks
 
