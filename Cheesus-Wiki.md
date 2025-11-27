@@ -1,5 +1,6 @@
-Welcome to the Cheesus Wiki!\
-Here you will find every feature added by the mod.
+<img width="660" height="280" alt="header_wiki" src="https://github.com/user-attachments/assets/35db693f-d9d7-487f-935a-9ca3d873c351" /> \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Welcome to the Cheesus Wiki! Here you will find every feature added with Cheesus.
+
 <br><br><br><br><br>
 ## Getting Started – Cheese Production
 With this cheese you can create every other type of cheese included with this mod.
@@ -17,13 +18,14 @@ All you need:\
 
 There are 6 different kinds of cheese.\
 From the basic cheese other types with special properties can be made.
+<br><br>
 
-*Image of all cheese variants*\
+<img width="194" height="128" alt="cheese" src="https://github.com/user-attachments/assets/c3405081-bf22-4de8-8aa9-4111c228dc29" />
 
-Default Cheese
-
+### Default Cheese
 *image of Cheese strainer next to default cheese*\
-The cheese base for all other variants can be made with the cheese strainer, some milk and time.\
+Production: 3 buckets of milk into the cheese strainer.\
+This one is base for all other variants. It can be made with a cheese strainer, some milk, and patience.\
 It will not give any effect but it is really filling to the player and can be crafted into slices of placed and destroyed to also get the slices.
 
 ### Altitude Cheese
