@@ -5,13 +5,13 @@
 ## Getting Started – Cheese Production
 With this cheese you can create every other type of cheese included with this mod.
 
-Process: place three milk buckets in the cheese strainer.\
-Particles should appear, to indicate it's working correctly. \
-After some time, one cheese wheel can be harvested.
-
 All you need:\
 • 3 buckets of milk\
 • cheese strainer
+
+Process: place three milk buckets in the cheese strainer.\
+Particles should appear, to indicate it's working correctly. \
+After some time, one cheese wheel can be harvested.
 
 <img width="252" height="293" alt="strainer1" src="https://github.com/user-attachments/assets/7191f93a-c7e7-4c4d-996e-848c23199460" />
 <img width="150" height="240" alt="arrow1" src="https://github.com/user-attachments/assets/c5cef6da-9cdb-4722-82d7-e54486e008af" />
