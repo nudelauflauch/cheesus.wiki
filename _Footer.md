@@ -1,0 +1,1 @@
+[Cheese Types](https://github.com/nudelauflauch/cheesus/wiki/Cheese-Types)
