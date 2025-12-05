@@ -69,7 +69,7 @@ Nutrition: 3
 
 ## Meals With Farmer's Delight
 
-If you have farmers delight installed you can also craft even more cheese meals
+If you have farmers delight installed you can craft even more cheese meals
 
 ### Gourmet Cheese
 
