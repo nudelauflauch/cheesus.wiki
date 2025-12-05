@@ -89,5 +89,6 @@ Nutrition: 6
 <img width="32" height="32" alt="lasagna" src="https://github.com/user-attachments/assets/3703d72e-41c8-4be8-9f86-a130da7858e6" /> <br>
 - two cheese slices <br>
 - underneath tomato sauce and steak/beef patty <br>
-- 2x raw pasta below <br>
+- 2x raw pasta below
+
 Nutrition: 7
