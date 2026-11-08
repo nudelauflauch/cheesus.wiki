@@ -40,3 +40,11 @@ When consumed, it will give the player the strength effect for 10 seconds.
 <img width="194" height="110" alt="prod1" src="https://github.com/user-attachments/assets/cdd66df4-f950-4f1b-9a77-de5c8017abd7" />\
 Production: place the regular cheese in a dark spot (light level below 5).\
 The mold will form over time. It will grant reganeration for 10 seconds when the cheese or the cheese slice is eaten.
+
+## Silent Cheese
+
+<img width="194" height="110" alt="silent cheese" src="https://github.com/user-attachments/assets/a56a98c8-0648-47d4-adca-f73bb0974d04" />\
+Production: a normal cheese placed in the Deep Dark will turn to a silent cheese when under light level 3
+On consumption, it will give the player the new muted effect. Which whom one is invisible to sculk sensors and such kind.
+
+
