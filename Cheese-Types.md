@@ -45,7 +45,7 @@ The mold will form over time. It will grant reganeration for 10 seconds when the
 
 <img width="194" height="110" alt="silent cheese" src="https://github.com/user-attachments/assets/a56a98c8-0648-47d4-adca-f73bb0974d04" />\
 Production: a normal cheese placed in the Deep Dark will turn to a silent cheese when under light level 3
-On consumption, it will give the player the new muted effect. Which whom one is invisible to sculk sensors and such kind. /
-only available on Cheesus 1.21.1
+On consumption, it will give the player the new muted effect. Which whom one is invisible to sculk sensors and such kind.
+<br>only available on Cheesus 1.21.1
 
 
